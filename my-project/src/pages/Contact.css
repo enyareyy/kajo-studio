@@ -1,0 +1,78 @@
+.Contact-header-img{
+    width: 51%;
+}
+.Contact-header-img img{
+    width: 100%;
+    display: block;
+}
+.Contact-single-text{
+    padding-top: 35px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+}
+.Contact-single-text-img{
+  display: none;
+}
+.input-row {
+    display: flex;
+    gap: 20px; 
+}
+
+.input-row-Contact{
+    width: 280px;
+    height: 45px;
+    margin-bottom: 35px;
+  }
+  .input-row-Contact input{
+    height: 100%;
+  } 
+.Contact-hero-h1 {
+    font-family: "Anton SC", sans-serif;
+    font-size: 6.875rem; 
+    line-height: 1;
+    font-weight: 500;
+    margin: 1rem 0;
+    margin-bottom: 110px;
+  }
+  ::placeholder {
+    color: inherit;
+  }
+  
+
+.contact-form input,
+.contact-form textarea {
+  background-color: #181A1B !important;
+    border: 1px solid #FFFFFF33;
+    color: white;
+    font-size: 16px;
+    color: #FFFFFF33 !important; 
+    opacity: 1; 
+    width: 100%;
+    font-family: 'Inter Tight', sans-serif;
+}
+
+
+.contact-form textarea {
+    resize: vertical;
+    height: 100px;
+  }
+  .contact-form button {
+    background: white;
+    color: black;
+    padding: 14px;
+    font-weight: 600;
+    font-size: 16px;
+    border: none;
+    cursor: pointer;
+    transition: background 0.3s ease;
+    border-radius: 30px;
+    margin-bottom: 24px;
+  }
+  
+  .contact-form button:hover {
+    background: #ddd;
+  }

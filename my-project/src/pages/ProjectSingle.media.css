@@ -1,0 +1,91 @@
+
+/* --- Масштаб ~110% (ширина окна уменьшается примерно на 10%) --- */
+@media (max-width: 1350px) {
+    .project-head2{
+        text-align: center;
+        margin-left: 270px;
+    }
+    #project-info1{
+        width: 900px;
+        text-align: center;
+        padding-left: 100px;
+    }
+  }
+  
+  /* --- Масштаб ~125% --- */
+  @media (max-width: 1300px) {
+    #project-info1{
+        width: 900px;
+        text-align: center;
+    }
+    .project-head-p{
+        font-size: 16px;
+    }
+    .project-head-h4{
+        font-size: 18px;
+    }
+    
+    .project-head2{
+        text-align: center;
+        margin-left: 220px;
+    }
+  }
+  
+  /* --- Масштаб ~150% --- */
+  @media (max-width: 1150px) {
+    #project-info1{
+        width: 900px;
+        text-align: center;
+        padding-left: 100px;
+    }
+    .project-head2{
+        text-align: center;
+        padding-left: 5px;
+    }
+    .project-head-p{
+        font-size: 14px;
+    }
+    .project-head-h4{
+        font-size: 16px;
+    }
+  }
+  
+  /* --- Масштаб ~175% --- */
+  @media (max-width: 1024px) {
+    #project-info1{
+        width: 600px;
+        /* margin-left: 1px; */
+    }
+    .project-head2{
+        margin-left: 100px;
+    }
+    .project-img-two img{
+        width: 49.3%;
+    }
+    .project-head-p{
+        font-size: 12px;
+    }
+    .project-head-h4{
+        font-size: 14px;
+    }
+  }
+  
+  /* --- Масштаб ~200% --- */
+  @media (max-width: 768px) {
+    #project-info1{
+        width: 500px;
+    }
+    
+    .project-head2{
+        margin-left: 85px;
+    }
+    .project-head-p{
+        font-size: 11px;
+    }
+    .project-head-h4{
+        font-size: 13px;
+    }
+    .project-img-two img{
+        width: 49.2%;
+    }
+}

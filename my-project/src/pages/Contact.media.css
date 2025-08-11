@@ -1,0 +1,76 @@
+@media (max-width: 1350px){
+  .Contact-single-text-img{
+    width: 100%;
+    display: block;
+  }
+  .Contact-single-text-img img{
+    width: 100%;
+  }
+  .Contact-header-img {
+    display: none;
+} 
+.Contact-hero-h1 {
+  margin-bottom: 60px;
+  font-size: 80px;
+}
+}
+@media (max-width: 1152px) {
+  .Contact-hero-h1 {
+    margin-bottom: 50px;
+    font-size: 70px;
+  }
+    .input-row-Contact {
+      width: 240px;
+    }
+    .Contact-single-text-img{
+        width: 100%;
+        display: block;
+      }
+      .Contact-single-text-img img{
+        width: 100%;
+      }
+      .Contact-header-img {
+        display: none;
+    } 
+  }
+  
+  /* 150% */
+  @media (max-width: 960px) {
+    .Contact-hero-h1 {
+      margin-bottom: 40px;
+      font-size: 60px;
+    }
+    .input-row {
+      flex-direction: column;
+      gap: 15px;
+    }
+    .input-row-Contact {
+      width: 100%;
+    }
+  }
+  
+  /* 175% */
+  @media (max-width: 822px) {
+    .Contact-hero-h1 {
+      margin-bottom: 30px;
+      font-size: 50px;
+    }
+    .Contact-header-img {
+      width: 100%;
+    }
+  }
+  
+  /* 200% */
+  @media (max-width: 720px) {
+    .Contact-hero-h1 {
+      margin-bottom: 20px;   
+      font-size: 40px;   
+    }
+    .contact-form {
+      gap: 8px;
+    }
+    .contact-form button {
+      padding: 12px;
+      font-size: 14px;
+    }
+  }

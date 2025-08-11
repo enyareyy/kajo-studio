@@ -1,0 +1,25 @@
+@media (max-width: 1000px){
+    
+#journal-card-h3{
+    width: 150px;
+}
+#journal-cardP,
+    #journal-card-p {
+        font-size: 12px;
+    }
+    #journal-card-h3{
+        font-size: 20px;
+    }
+}
+@media (max-width: 768px){
+    #journal-card-h3{
+        font-size: 15px;
+    }
+    #journal-card-h3{
+        width: 250px;
+    }
+    #journal-cardP,
+    #journal-card-p {
+        font-size: 10px;
+    }
+}

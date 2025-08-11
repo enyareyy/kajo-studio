@@ -1,0 +1,164 @@
+.Studio{
+    color: white;
+    background-color: black;
+}
+.Studio-Head-Img{
+    width: 100%;
+}
+.Studio-Head-Img img{
+    width: 100%;
+    display: block;
+}
+.Team-Img{
+    width: 450,5px; 
+}
+.Team-Img img{
+    width: 100%;
+    height: 100%;
+}
+
+.team-h1 h1{
+  font-size: 160px;
+}
+.Team-card:nth-child(odd) {
+    background-color: #1F2122; 
+  } 
+  .Team-card:nth-child(even) {
+    background-color: #181A1B;
+  }
+
+.Team-card-text{
+    padding: 20px;
+}
+
+.Team-card-text h3{
+    font-family: "Anton SC", sans-serif;
+    font-weight: 400;
+    font-size: 46px;
+    line-height: 1;
+    color: white;
+    width: 70px;
+  }
+
+
+
+
+.studio-roots {
+    display: flex;
+    /* flex-wrap: wrap; */
+    justify-content: space-between;
+  }
+  
+  .studio-root1 {
+    width: 100%;
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 15px;
+    padding: 20px;
+    height: 100vh;
+  }
+  
+  .studio-root2 {
+    width: 100%;
+    background-color: #181A1B;
+    padding: 20px;
+  }
+  
+  .awards-card {
+    padding: 1.5rem;
+    max-width: 230px;
+    width: 100%;
+    height: auto;
+  }
+  
+  .awards-text1 h2 {
+    font-family: "Inter Tight", sans-serif;
+    font-size: clamp(20px, 2vw, 30px);
+    max-width: 100%;
+  }
+  
+  .award-card-logo {
+    font-size: clamp(16px, 1.5vw, 20px);
+    font-weight: 400;
+    font-family: "Anton SC", sans-serif;
+  }
+  
+  .awards-text1 p {
+    font-family: "Inter Tight", sans-serif;
+    font-size: clamp(14px, 1.5vw, 20px);
+    margin-bottom: 1.5rem;
+    max-width: 100%;
+  }
+  
+  .awards-text2 p {
+    font-family: "Inter Tight", sans-serif;
+    font-size: clamp(10px, 1vw, 14px);
+    margin-bottom: 2px;
+    color: white;
+  }
+  
+  .awards-text2 span {
+    font-size: clamp(8px, 0.9vw, 12px);
+    line-height: 1.3;
+  }
+  
+  .awards-text2 {
+    width: 100%;
+  }
+  
+  .awards-lists {
+    padding: 2rem;
+    display: flex;
+    flex-direction: column;
+    gap: 2rem;
+  }
+  
+  .awards-list h1 {
+    font-size: clamp(24px, 3vw, 36px);
+  }
+  
+  .award-list-one {
+    display: flex;
+    justify-content: space-between;
+  }
+  
+  .award-text-h2 {
+    font-family: "Inter Tight", sans-serif;
+    font-weight: 500;
+    font-size: clamp(16px, 2vw, 22px);
+  }
+  
+  .home-hero-text-p {
+    font-size: clamp(10px, 1vw, 14px);
+  }
+  
+  .line {
+    height: 1px;
+    background-color: #333;
+    margin: 10px 0;
+  }
+
+  #awards-1 h2, #awards-4 h2{
+    width: 70px;
+}
+
+
+  #awards-1 { background-color: #4A61E2; }
+  #awards-1 h2, #awards-1 span { color: #ACB5F7; }
+  #awards-2 { background-color: #DE7C41; }
+  #awards-2 h2, #awards-2 span { color: #A44F1C; }
+  #awards-3 { background-color: #5C4782; }
+  #awards-3 h2, #awards-3 span { color: #9B83B0; }
+  #awards-4 { background-color: #3C7C71; }
+  #awards-4 h2, #awards-4 span { color: #6BB5A8; }
+  #awards-5 { background-color: #F55733; }
+  #awards-5 h2, #awards-5 span { color: #CB2C13; }
+  #awards-6 { background-color: #070707; }
+  #awards-6 h2, #awards-6 span { color: #868686; }
+  #awards-7 { background-color: #9CD3D6; }
+  #awards-7 h2, #awards-7 span { color: #37999D; }
+  #awards-8 { background-color: #E53E48; }
+  #awards-8 h2, #awards-8 span { color: #9E151D; }
+  #awards-9 { background-color: #9CD3D6; }
+  #awards-9 h2, #awards-9 span { color: #37999D; }
+  

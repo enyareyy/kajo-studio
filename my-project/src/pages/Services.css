@@ -1,0 +1,162 @@
+.Services{
+    background-color: black;
+    color: white;
+}
+.Services-Head{
+    color: white;
+    /* background-color: black; */
+}
+
+.services-brand-strategy{
+    display: flex;
+    gap: 11px;  
+    /* flex-wrap: wrap; */
+}
+.brand-strategy-block-1-img{
+    width: 472px;
+    height: 472px;
+    /* border: 1px solid white; */
+}
+.brand-strategy-block-1-img img{
+    width: 100%;
+    height: 100%;
+}
+.brand-strategy-block-2-img{
+    width: 868px;
+    height: 472px;
+    /* border: 1px solid white; */
+}
+
+.brand-strategy-block-2-img img{
+    width: 100%;
+    height: 100%;
+}
+
+.services-brand-strategy{
+    margin-top: 50px;
+}
+.services-head-tree-block{
+    background: linear-gradient(
+    to bottom,
+    black 0%,
+    #0E1011 10%,
+    black 20%,
+    #0E1011 30%,
+    black 40%,
+    #0E1011 50%,
+    black 60%,
+    #0E1011 70%,
+    black 80%,
+    #0E1011 90%,
+    black 100%
+);}
+
+.brand-strategy-block-1-h1{   
+    font-family: "Anton SC", sans-serif;
+    font-weight: 400;
+    font-size: 97px;
+    line-height: 1;
+    color: white;
+    margin-top: 50px;
+}
+
+.brand-strategy-block-2-text{
+    margin-left: 1px;
+}
+
+.brand-strategy-block-2-h2{
+    font-family: "Inter Tight", sans-serif;
+    font-weight: 500;
+    font-size: 39px;
+    margin-top: 50px;
+}
+
+.brand-strategy-block-2-text-main{
+    margin-top: 20px;
+}
+
+.brand-strategy-block-2-text-h2{
+    font-family: "Inter Tight", sans-serif;
+    font-weight: 400;
+    font-size: 32px;
+}
+
+.line {
+    height: 2px;
+    width: 100%;
+    background-color: #FFFFFF33;
+}
+
+
+
+.servicesClients{
+    background-color: #181A1B;
+    display: flex;
+}
+.testimonial-block-fade-main{
+    margin-top: 140px;
+}
+.servicesClients-img{
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+.servicesClients-img img{
+    width: 50px;
+    height: 50px;
+    cursor: pointer;
+}
+
+.servicesClients-text{
+    width: 50%;
+    padding: 30px;
+}
+.servicesClients-text img{
+    margin-bottom: 150px;
+}
+
+.testimonial-block-fade h3{
+    font-size: 54px;
+    font-weight: 600;
+    font-family: "Inter Tight", sans-serif;
+}
+
+
+.process-block-text-2{
+    margin-top: 180px;
+}
+.process-block-text h2{
+    font-size: 44px;
+    font-weight: 600;
+    font-family: "Inter Tight", sans-serif;
+}
+.process-block{
+    display: flex;
+}
+.process-blocks-text{
+    width: 50%;
+}
+.process-block-text{
+    padding: 33px;
+}
+.process-block-img{
+    width: 50%;
+    display: block;
+    line-height: 0;
+
+}
+
+.process-block-img img{
+    width: 100%;
+}
+.process-block-text-p{
+    display: flex;
+    gap: 20px;
+}
+
+.process-block:nth-child(odd) {
+    background-color: #181A1B; 
+  } 
+  .process-block:nth-child(even) {
+    background-color: #101112;
+  }

@@ -1,0 +1,31 @@
+#journal-single-card-h3{
+    font-size: 35px;
+    color: white;
+    font-family: "Anton SC", sans-serif;
+    font-weight: 400;
+    line-height: 1.2;
+}
+
+#journal-single-card-p{
+    font-family: "Inter Tight", sans-serif;
+    font-size: 20px;
+    font-weight: 400;
+}
+.journal-single-text{
+    margin-top: 350px;
+}
+.journal-single-text-main{
+    margin-top: 120px;
+}
+
+.journal-single-h1{
+    font-family: "Anton SC", sans-serif;
+    font-size: 50px; 
+    font-weight: 500;
+    line-height: 1.2;
+}
+
+
+.journal-single-text-img{
+    display: none;
+}

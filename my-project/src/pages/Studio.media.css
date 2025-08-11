@@ -1,0 +1,70 @@
+
+@media (min-resolution: 110dpi) and (max-resolution: 119dpi) {
+    .Team-card {
+      zoom: 1.1;
+    }
+  }
+
+  
+  @media (min-resolution: 120dpi) and (max-resolution: 134dpi) {
+    .Team-card {
+      zoom: 1.25;
+    }
+  }
+
+  @media (min-resolution: 135dpi) and (max-resolution: 164dpi) {
+    .Team-card {
+      zoom: 1.5;
+    }
+  }
+  
+  @media (min-resolution: 165dpi) and (max-resolution: 184dpi) {
+    .Team-card {
+      zoom: 1.75;
+    }
+  }
+
+  @media (min-resolution: 185dpi) {
+    .Team-card {
+      zoom: 2;
+    }
+  }
+  
+
+  @media (max-width: 1200px){
+    .studio-roots {
+      display: flex;
+      flex-wrap: wrap;
+    }
+    .studio-root1 {
+      height: 200vh;
+    }
+    .team-h1 h1{
+      font-size: 120px;
+    }
+  }
+
+  @media (max-width: 1024px){
+    .studio-root1 {
+      height: 250vh;
+    }
+    .team-h1 h1{
+      font-size: 90px;
+    }
+  }
+
+  @media (max-width: 768px) {
+    .studio-roots {
+      flex-direction: column;
+    }
+    .studio-root1 {
+      height: 280vh;
+    }
+    .awards-list {
+      padding: 1rem 0;
+    }
+    .team-h1 h1{
+      font-size: 70px;
+    }
+  }
+  

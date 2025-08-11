@@ -1,0 +1,279 @@
+@media (max-width: 1350px) {
+  .home-header {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+
+  .home-header-img {
+    display: none;
+  }
+
+  .home-header-text {
+    width: 100%;
+    align-items: center;
+    padding: 0,5rem 0,5rem;
+  }
+
+  .text-wrapper {
+    width: 80%;
+    margin: 0 auto;
+    padding: 0;
+  }
+
+  .home-hero-text,
+  .mini-header,
+  .home-about-us,
+  .home-brands {
+    margin-left: 0;
+  }
+}
+
+
+
+
+
+@media (max-width: 1360px) {
+  .home-pages-h1 {
+    font-size: 180px;
+    text-align: center;
+  }
+  .home-pages-p {
+    font-size: 50px;
+    text-align: center;
+  }
+  .project-info h3 {
+    font-size: 22px;
+  }
+  .home-projects-main {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 1200px) {
+  .home-pages-h1 {
+    font-size: 150px;
+    text-align: center;
+  }
+  .home-pages-p {
+    font-size: 42px;
+    text-align: center;
+  }
+  .project-info h3 {
+    font-size: 20px;
+  }
+  .project-card {
+    margin: 0 auto;
+  }
+  .home-projects-main {
+    justify-content: center;
+  }
+}
+
+@media (max-width: 1024px) {
+  .home-pages-h1 {
+    font-size: 120px;
+    text-align: center;
+  }
+  .home-pages-p {
+    font-size: 34px;
+    text-align: center;
+  }
+  .project-info h3 {
+    font-size: 18px;
+  }
+  .home-projects-main {
+    flex-direction: column;
+    align-items: center;
+  }
+}
+
+@media (max-width: 768px) {
+  .home-pages-h1 {
+    font-size: 90px;
+    text-align: center;
+  }
+  .home-pages-p {
+    font-size: 28px;
+    text-align: center;
+  }
+  .project-card {
+    width: 90%;
+    margin: 0 auto;
+  }
+  .project-info {
+    width: 90%;
+    margin: 0 auto;
+    justify-content: space-between;
+  }
+}
+
+@media (max-width: 480px) {
+  .home-projects-pages {
+    justify-content: space-between; 
+  }
+
+  .home-pages-h1 {
+    font-size: 70px;
+    text-align: center;
+  }
+
+  .home-pages-p {
+    font-size: 24px;
+    text-align: center;
+  }
+
+  .project-card {
+    width: 100%;
+    margin: 0 auto;
+  }
+
+  .project-info {
+    width: 80%;
+    margin: 0 auto;
+    text-align: center;
+    flex-direction: column;
+    gap: 5px;
+  }
+
+  .project-info h3 {
+    font-size: 16px;
+  }
+}
+
+
+
+
+
+
+
+@media (max-width: 1150px) {
+  .home-servises-branding-text{
+    margin-top: 50px;
+    text-align: center;
+  }
+  .home-servises-Brand-Strategy-1 {
+    flex-direction: column;
+    align-items: center;
+    text-align: center;
+  }
+  .home-servises-Brand-Strategy-tytle h4{
+    font-size: 45px;
+    width: 700px;
+  }
+  .home-servises-Brand-Strategy-img {
+    display: none;
+  }
+
+  .home-servises-Brand-Strategy-text {
+    text-align: center;
+    align-items: center;
+    width: 80%;
+    margin: 0 auto;
+  }
+  .home-servises-branding {
+    justify-content: center;
+    text-align: center;
+    gap: 50px;
+  }
+  .home-branding{
+    margin-left: 125px;
+  }
+}
+
+@media (max-width: 1000px) {
+  .home-servises-Brand-Strategy-text h1 {
+    font-size: 90px;
+  }
+  .home-servises-Brand-Strategy-text h4 {
+    font-size: 40px;
+    width: 650px;
+    /* border: 1px solid pink; */
+  }
+  .home-servises-branding {
+    flex-direction: column;
+    align-items: center;
+    gap: 20px;
+  }
+  .home-servises-branding-text{
+  text-align: center;;
+}
+}
+
+@media (max-width: 800px) {
+  .home-servises-Brand-Strategy-text h1 {
+    font-size: 70px;
+  }
+  .home-servises-Brand-Strategy-text h4 {
+    font-size: 22px;
+  }
+  .home-branding{
+    margin-left: 100px;
+  }
+}
+
+@media (max-width: 767px) {
+  .home-servises-Brand-Strategy-text {
+    width: 90%;
+  }
+  .home-servises-Brand-Strategy-text h1 {
+    font-size: 55px;
+  }
+  .home-servises-Brand-Strategy-text h4 {
+    font-size: 20px;
+  }
+  .home-servises-branding-h5 {
+    font-size: 18px;
+  }
+  .home-servises-Brand-Strategy-tytle-2 h4{
+    width: 600px;
+    text-align: center;
+  }
+  .home-branding{
+    margin-left: 55px;
+  }
+}
+
+
+
+
+@media (max-width: 1200px) {
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* При 150% (ширина до 992px) */
+@media (max-width: 992px) {
+  .testimonials-grid {
+    grid-template-columns: repeat(2, 1fr);
+  }
+}
+
+/* При 175% (ширина до 768px) */
+@media (max-width: 768px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+  }
+}
+
+/* При 200% (ширина до 576px) */
+@media (max-width: 576px) {
+  .testimonials-grid {
+    grid-template-columns: 1fr;
+    gap: 15px;
+  }
+  
+  .testimonial-card h3 {
+    font-size: 24px;
+  }
+  
+  .testimonial-card-p {
+    font-size: 14px;
+  }
+  
+  .testimonial-author img {
+    width: 40px;
+    height: 40px;
+  }
+}

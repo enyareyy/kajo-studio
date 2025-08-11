@@ -1,0 +1,64 @@
+@media (max-width: 1200px) {
+    .footerBlock1 h1 {
+        font-size: 150px;
+    }
+    .footerInfos ul {
+        font-size: 21px;
+    }
+}
+
+/* 175% (примерно ≤ 992px) */
+@media (max-width: 992px) {
+    .footerBlock1 h1 {
+        font-size: 120px;
+    }
+    .footerBlock-2 {
+        justify-content: center;
+        text-align: center;
+    }
+    .footerInfos {
+        width: 45%;
+    }
+    .footerInfos ul {
+        font-size: 20px;
+    }
+}
+
+/* 200% (примерно ≤ 768px) */
+@media (max-width: 768px) {
+    .footerBlock1 h1 {
+        font-size: 90px;
+    }
+    .footerBlock-2 {
+        flex-direction: column;
+        align-items: center;
+    }
+    .footerInfos {
+        width: 100%;
+        text-align: center;
+    }
+    .footerInfos ul {
+        font-size: 18px;
+    }
+    .footerBlock-3 {
+        flex-direction: column;
+        align-items: center;
+    }
+}
+
+/* 110–125% (примерно ≤ 1400px) */
+@media (max-width: 1400px) {
+    .footerBlock1 h1 {
+        font-size: 120px;
+    }
+}
+
+/* Доп. защита на супер-малких экранах (≤ 480px) */
+@media (max-width: 480px) {
+    .footerBlock1 h1 {
+        font-size: 60px;
+    }
+    .footerInfos ul {
+        font-size: 16px;
+    }
+}

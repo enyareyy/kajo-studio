@@ -1,0 +1,34 @@
+.ProjectSingle{
+    background-color: black;
+}
+#project-info1{
+    width: 900px;
+}
+.project-head2{
+    display: flex;
+    gap: 50px;
+    padding-bottom: 40px;
+}
+.project-head-p{
+    font-style: italic;
+    font-size: 18px;
+    font-weight: 500;
+}
+.project-head-h4{
+    margin-top: 5px;
+    font-family: "Inter Tight", sans-serif;
+    font-size: 20px;
+    font-weight: 500;
+}
+.project-info-block-2{
+    padding-bottom: 50px;
+}
+
+.project-img-two{
+    display: flex;
+    gap: 10px;
+    margin-top: 10px;
+}
+.project-img-two img{
+    width: 49.4%;
+}

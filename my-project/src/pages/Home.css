@@ -1,0 +1,386 @@
+body {
+    background-color: #0E1011;
+}
+.container {
+  max-width: 85%;
+  margin: 0 auto;
+}
+.text-wrapper {
+  width: 90%;
+  padding: 0 2rem;  
+}
+
+h1, h2, h4, p, ul {
+  margin: 0;
+  padding: 0;
+}
+.home-header {
+  display: flex;
+  width: 100%;
+  min-height: 100vh;
+}
+
+.home-header-img {
+  width: 50%;
+  height: 100vh;
+  overflow: hidden;  
+}
+
+.home-header-img img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+}
+
+.home-header-text {
+  width: 50%;
+  display: flex;
+  flex-direction: column;
+  justify-content: flex-start;
+  background-color: #0E1011;
+  color: white;
+}
+
+.mini-header {
+  margin-top: 2rem;
+  margin-bottom: 2rem;
+  margin-left: 31px;
+}
+
+.mini-header nav {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.mini-header-ul {
+  font-family: "Inter Tight", sans-serif;
+  display: flex;
+  gap: 2rem;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.mini-header-ul a {
+  text-decoration: none;
+  color: white;
+  font-size: 1rem;
+  font-weight: 500;
+}
+
+.mini-header-btn {
+  background-color: transparent;
+  padding: 0.5rem 1rem;
+  cursor: pointer;
+  border: none;
+}
+
+.mini-header-btn a {
+  color: white;
+  font-weight: 525;
+}
+
+.home-hero-h1 {
+  font-family: "Anton SC", sans-serif;
+  font-size: 6.875rem; 
+  line-height: 1;
+  font-weight: 500;
+  margin: 1rem 0;
+  margin-bottom: 90px;
+}
+.home-hero-text{
+  margin-left: 31px;
+}
+.home-hero-text-p {
+  font-style: italic;
+  font-size: 1.125rem; 
+  color: #FFFFFF99;
+  margin: 0.5rem 0;
+}
+
+.home-header-text-h4 {
+  font-family: "Inter Tight", sans-serif;
+  font-size: 1.5rem; 
+  font-weight: 400;
+  color: white;
+  margin-top: 1rem;
+}
+
+.home-about-us {
+  margin-top: 3rem;
+}
+
+.about-h2 {
+  font-size: 1.75rem; 
+  font-weight: 700;
+  margin: 1rem 0;
+}
+
+.home-about-p {
+  font-size: 1rem;
+  line-height: 1.7;
+  color: #ccc;
+}
+
+.home-brands {
+  margin-top: 3rem;
+}
+
+.home-brand-img {
+  display: flex;
+  gap: 2rem;
+  margin: 1rem 0;
+}
+
+.home-about-us{
+  margin-top: 20%;
+  margin-bottom: 10%;
+}
+.home-about-us{
+  margin-left: 30px;
+}
+.about-h2{
+  font-family: "Anton SC", sans-serif;
+  font-weight: 400;
+  font-size: 60px;
+  line-height: 1;
+  color: white;
+}
+.home-about-p{
+  font-family: "Inter Tight", sans-serif;
+  color:#FFFFFF99;
+  font-size: 16px;
+  line-height: 1.5;
+}
+.home-brands{
+  margin-top: 15%;
+  margin-bottom: 10%;
+}
+.home-brands p{
+  margin-left: 30px;  
+}
+.home-brand-img{
+  display: flex;
+  justify-content: space-around;
+  margin-top: 5%;
+}
+.home-brand-img img{
+  width: 100px;
+  margin-right: 0.5rem;
+}
+
+
+
+
+.homeprjs{
+  background-color: #181A1B;
+  width: 100%;
+}
+.home-projects {
+  background-color: #181A1B;
+  width: 100%;
+  color: white; 
+}
+
+.home-projects-head {
+  padding: 2rem 0; 
+}
+
+.home-projects-pages {
+  display: flex;
+  justify-content: space-between;
+}
+
+.home-pages-h1 {
+  font-family: "Anton SC", sans-serif;
+  font-size: 220px;
+  font-weight: 400;
+  line-height: 1;
+  margin: 1rem 0;
+}
+
+.home-pages-p {
+  font-family: "Inter Tight", sans-serif;
+  font-size: 60px;
+  font-weight: 600;
+  line-height: 1;
+  margin: 1rem 0;
+}
+
+.home-projects-main {
+  display: flex;
+  flex-wrap: wrap;
+  padding: 2rem 0;
+  background-color: #181A1B; 
+}
+
+.project-card {
+  width: 675px;
+  text-align: center;
+  margin-bottom: 2rem;
+  background-color: #181A1B; 
+}
+
+.project-img {
+  width: 100%;
+  height: auto;
+  display: block;
+}
+
+.project-info {
+  width: 640px;
+  margin: 0 auto;
+  display: flex;
+  justify-content: space-between;
+  padding: 10px 0;
+  background-color: #181A1B; 
+}
+
+.project-info h3 {
+  font-family: "Inter Tight", sans-serif;
+  font-size: 25px;
+  font-weight: 600;
+}
+
+
+
+
+
+
+.home-servises{
+  color: white;
+}
+.home-servises-Brand-Strategy-1{
+  display: flex;
+  align-items: flex-start; 
+}
+.home-servises-Brand-Strategy-img{
+  width:595px;
+}
+.home-servises-Brand-Strategy-img img{
+  width: 100%;
+}
+.home-servises-Brand-Strategy-tytle h1{
+  font-family: "Anton SC", sans-serif;
+  font-size: 6.875rem; 
+  line-height: 1;
+  font-weight: 500;
+  margin: 1rem 0;
+  margin-top: 50px;
+}
+.home-servises-Brand-Strategy-tytle h4{
+  font-family: "Inter Tight", sans-serif;
+  font-size: 1.5rem; 
+  font-weight: 400;
+  margin-top: 1rem;
+}
+.home-servises-branding-text{
+  margin-top: 280px;
+  text-align: left;
+}
+.home-servises-Brand-Strategy-text {
+  flex: 1;
+  text-align: left;
+  display: flex;
+  flex-direction: column;
+  justify-content: left;
+  /* max-width: 99%;
+  width: 0 auto; */
+  
+}
+
+.home-servises-branding{
+  width: 464px;
+  display: flex;
+  justify-content: space-between;
+  color: white;
+}
+.home-servises-branding-h5{
+  font-size: 22px;
+  font-family: "Inter Tight", sans-serif;
+  font-weight: 600;
+}
+.home-servises-website-design{
+  display: flex;
+  justify-content: space-between;
+}
+
+
+
+
+
+
+.home-reviews {
+  background-color: #0E1011;
+  color: white;
+}
+
+.quotes {
+  width: 47px;
+  height: 50px;
+  margin-top: 15px;
+  margin-bottom: 35px;
+}
+
+.testimonials-grid {
+  display: grid;
+  grid-template-columns: repeat(3, 1fr);
+  margin-top: 40px;
+}
+
+.testimonial-card {
+  padding: 24px;
+  color: white;
+}
+
+.testimonial-card:nth-child(odd) {
+  background-color: #101112;
+} 
+.testimonial-card:nth-child(even) {
+  background-color: #181A1B;
+}
+
+.testimonial-card h3 {
+  font-size: 30px;
+  font-weight: 600;
+  margin-bottom: 10px;
+  font-family: "Inter Tight", sans-serif;
+}
+
+.testimonial-card-p {
+  font-size: 15px;
+  color: #FFFFFF99;
+  margin-bottom: 16px;
+  font-family: "Inter Tight", sans-serif;
+}
+
+.testimonial-author {
+  display: flex;
+  align-items: center;
+  gap: 10px;
+}
+
+.testimonial-author img {
+  width: 50px;
+  height: 50px;
+  border-radius: 50%;
+}
+
+.testimonial-author-info {
+  line-height: 1;
+}
+
+.testimonial-author-info p:first-child {
+  margin-top: 20px;
+  font-weight: 500;
+  font-family: "Inter Tight", sans-serif;
+  color: white;
+}
+
+.testimonial-author-info p:last-child {
+  font-size: 15px;
+  color: #777;
+  font-weight: 300;
+}
